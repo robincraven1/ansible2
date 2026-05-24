@@ -1,0 +1,15 @@
+{
+  "netbox_device": {
+    "name": "edge-router-01",
+    "site": "Equinix-LD5",
+    "status": "active",
+    "tenant": "Production-Core"
+  },
+  "equinix_fabric_request": {
+    "connection_name": "NetDevOps-Transit-To-AWS",
+    "bandwidth_mbps": 1000,
+    "redundancy": "Primary",
+    "metro_code": "LD",
+    "notifications_email": "intern-demo@example.com"
+  }
+}
